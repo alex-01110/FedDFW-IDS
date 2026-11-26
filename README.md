@@ -1,4 +1,4 @@
-# Privacy-Preserving Intrusion Detection in IoV
+# Privacy-Preserving Network Intrusion Detection
 
 
 **English** | [简体中文](README.zh-CN.md)
