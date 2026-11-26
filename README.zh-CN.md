@@ -1,11 +1,11 @@
-# 面向隐私保护的车联网入侵检测 代码文档
+# 面向隐私保护的网络入侵检测 代码文档
 
 [English](README.md) | **简体中文**
 
 
-本仓库是论文 **Towards Privacy-Preserving Intrusion Detection in IoV: a Federated Learning Approach with Adaptive Differential Privacy and Dynamic Aggregation** 的实验代码。
+本仓库是论文 **Towards Privacy-Preserving Intrusion Detection in Consumer Electronics Networks: a Federated Learning Approach with Adaptive Differential Privacy and Dynamic Aggregation** 的实验代码。
 
-本项目面向车联网入侵检测，支持多客户端联邦训练及以下实验组件：
+本项目面向消费电子网络入侵检测，支持多客户端联邦训练及以下实验组件：
 
 1. **动态聚合**：使用 FedDFW 调整客户端聚合权重。
 2. **参数更新一致性筛选（PUC）**：根据参数更新方向筛选参数更新。
@@ -41,7 +41,7 @@ DP 和 AdaCliP 分支需要 `backpack-for-pytorch` 计算逐样本梯度。`opac
  - **CIC-IDS2017**：https://www.unb.ca/cic/datasets/ids-2017.html
  - **NSL-KDD**：https://web.archive.org/web/20150205070216/http://nsl.cs.unb.ca/NSL-KDD
 
- 本项目适用于多种车联网入侵检测数据集，请自行准备数据集并进行数据清洗与特征选择。当前数据路径定义在 `datasets.py` 中，相对于**运行命令时的工作目录**解析，请从 `FedDFW` 仓库根目录启动训练。
+ 本项目适用于多种网络入侵检测数据集，请自行准备数据集并进行数据清洗与特征选择。当前数据路径定义在 `datasets.py` 中，相对于**运行命令时的工作目录**解析，请从 `FedDFW` 仓库根目录启动训练。
 
 
 以下示例使用 `CIC-IoV2024`：

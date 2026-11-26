@@ -4,9 +4,9 @@
 **English** | [简体中文](README.zh-CN.md)
 
 
-This repository contains the experimental code for **Towards Privacy-Preserving Intrusion Detection in IoV: a Federated Learning Approach with Adaptive Differential Privacy and Dynamic Aggregation**.
+This repository contains the experimental code for **Towards Privacy-Preserving Intrusion Detection in Consumer Electronics Networks: a Federated Learning Approach with Adaptive Differential Privacy and Dynamic Aggregation**.
 
-The project supports multi-client federated training for intrusion detection in the Internet of Vehicles (IoV), with the following experimental components:
+The project supports multi-client federated training for intrusion detection in consumer electronics networks, with the following experimental components:
 
 1. **Dynamic aggregation**: FedDFW adjusts client aggregation weights.
 2. **Parameter Update Consistency (PUC)**: filters parameter updates based on their directions.
@@ -35,7 +35,7 @@ Due to GitHub's file size limitations, the datasets cannot be uploaded to this r
 - **CIC-IDS2017**: https://www.unb.ca/cic/datasets/ids-2017.html
 - **NSL-KDD**: https://web.archive.org/web/20150205070216/http://nsl.cs.unb.ca/NSL-KDD
 
-The project supports multiple IoV intrusion detection datasets. Prepare the datasets and perform data cleaning and feature selection yourself. Dataset paths are currently defined in `datasets.py` and resolved relative to the **working directory from which the command is run**. Start training from the `FedDFW` repository root.
+The project supports multiple network intrusion detection datasets. Prepare the datasets and perform data cleaning and feature selection yourself. Dataset paths are currently defined in `datasets.py` and resolved relative to the **working directory from which the command is run**. Start training from the `FedDFW` repository root.
 
 
 
